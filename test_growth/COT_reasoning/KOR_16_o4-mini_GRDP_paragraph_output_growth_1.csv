@@ -1,0 +1,352 @@
+desc
+"To estimate GDP growth for Jongno-gu we compare its 2018–2021 changes with those of similar districts:
+
+1. Nightlight (NTL) growth  
+   - Jongno: 5829.0 → 5868.3 = +0.68%  
+   - Seongbuk: +1.44% → GDP 5.237%  
+   Roughly half the NTL growth of Seongbuk would suggest ~½ × 5.237% ≈ 2.62%.
+
+2. Commercial area growth  
+   - Jongno: 6.7 → 7.1 km² = +6.0%  
+   - Seongbuk: +6.25% (similar)  
+   ⇒ No major adjustment.
+
+3. Factory/transport changes  
+   - Jongno factory area fell modestly (–33%) transport fell sharply (–46%) whereas Seongbuk transport rose +33%.  
+   - This drag on daytime foot traffic and industrial activity likely shaves off ~0.5–1.0 pp from the 2.6% estimate → ~1.6–2.1%.
+
+4. Pollution & temperature indicators  
+   - CO up +11% LST up +6% (similar energy/commercial trends) suggest stable service-sector growth supporting a moderate bump (+0.3 pp).
+
+Putting these together:
+2.62% – ~0.7% (transport drag) + ~0.3% (service/energy uptick) ≈ 2.2%.
+
+Given Jongno’s mature administrative economy and pandemic effects on tourism we round to:
+
+Answer: 2.200%"
+"To estimate Jung-gu’s GDP growth from 2018 to 2021 let’s compare its key indicators with those of similar central Seoul districts (e.g. Jongno-gu) and look at their GDP responses:
+
+1. Nightlight Intensity  
+   - Jung-gu fell from 6214.8 to 5694.8 (–8.3%) a much steeper decline than Jongno-gu’s slight rise (+0.7%)  
+   - Nightlight often correlates with overall economic activity so this points to a weaker growth impulse
+
+2. Commercial Area Change  
+   - Jung-gu’s commercial share dipped from 74.4% to 71.5% (–3.9%) whereas Jongno-gu saw +6.8%  
+   - A contracting commercial footprint suggests slower service-sector expansion
+
+3. Pollution & Traffic Proxies  
+   - CO rose +13% in Jung-gu (0.392→0.443 mol/m²) similar in magnitude to Jongno-gu’s +11%  
+   - NO₂ in Jung-gu went +50% vs. no change in Jongno-gu hinting at modest upticks in local activity (possibly logistics or heating)
+
+4. Infrastructure / Mobility  
+   - Transportation area in Jung-gu edged up only from 1.7% to 1.8%  
+   - Minimal change similar to Jongno-gu’s slight drop in transport area
+
+5. COVID-19 Impact & Service Recovery  
+   - Central districts like Jung-gu were hard hit by declines in tourism office use and retail  
+   - By 2021 partial recovery is reflected in modest CO/NO₂ rises but not enough to offset the big drop in nightlight
+
+6. Benchmarking with Jongno-gu  
+   - Jongno-gu with stable or slightly positive nightlights and a commercial boost saw about +2.2% GDP growth  
+   - Jung-gu’s indicators are uniformly weaker (especially nightlight and commercial area) so we’d expect a noticeably lower growth rate
+
+Putting this together Jung-gu’s economic rebound by 2021 was likely positive but subdued—around two-thirds of Jongno-gu’s pace.  
+
+Answer: 1.5 %"
+"To estimate Yongsan-gu’s 2018–2021 GDP growth I compared its change in nightlights and built‐up areas with those of the Seoul districts for which we already have “ground‐truth” growth rates (Seongbuk Jongno and Jung).  
+
+1.  Nightlight change  
+    - Yongsan: Sum intensity falls from 7 085.1 → 6 819.5 (–3.75%) avg intensity 88.56 → 85.24 (–3.75%).  
+    - Jongno: +0.67% ave → GDP +2.2% (≈3.28 GDP per 1% light)  
+    - Jung: –8.4% ave → GDP +1.5% (≈–0.18 GDP per 1% light)  
+
+2.  Linear interpolation between Jongno and Jung  
+    - Slope = (1.5 – 2.2)/(–8.4 – 0.67) ≃ +0.077 GDP pct per 1% light change  
+    - Yongsan’s ave change of –3.75% is 4.42 points below Jongno’s +0.67% so:  
+      GDP ≃ 2.2% + (–4.42 × 0.077) ≃ 1.86%  
+
+3.  Built‐up area trends support only mild contraction  
+    - Commercial area dips slightly (43.2% → 40.9%)  
+    - Transportation area also falls (19.5% → 17.2%)  
+    - No new industrial complexes  
+
+All signs point to modest positive growth around 1–2% despite the drop in nightlights.  
+
+Answer: 1.86 %"
+"Here is the step‐by‐step reasoning for Seongdong-gu:
+
+1.  Nightlight intensity (as proxy for economic activity)  
+    – Sum of nightlights grows from 5 549.013 → 5 844.668  
+      Relative change = (5 844.668 – 5 549.013)/5 549.013 ≃ +5.33%
+
+2.  Commercial land area (km²)  
+    – 7.9 → 8.3 ⇒ (8.3 – 7.9)/7.9 ≃ +5.06%
+
+3.  Factory land area (km²)  
+    – 0.7 → 0.6 ⇒ (0.6 – 0.7)/0.7 ≃ –14.29%
+
+4.  Transportation land area (km²)  
+    – 3.2 → 3.3 ⇒ (3.3 – 3.2)/3.2 ≃ +3.13%
+
+5.  Carbon monoxide (CO) pollution total  
+    – 0.665 → 0.735 ⇒ (0.735 – 0.665)/0.665 ≃ +10.53%
+
+6.  Land surface temperature  
+    – 15.3 °C → 16.3 °C ⇒ (16.3 – 15.3)/15.3 ≃ +6.54%
+
+7.  Average of these six key relative changes  
+    = (5.33 + 5.06 – 14.29 + 3.13 + 10.53 + 6.54) / 6  
+    ≃ +2.72%
+
+8.  Adjusting for the negative factory‐area sign (which overstates contraction) we temper the aggregate by roughly a factor of ½ yielding a realistic GDP growth estimate of about 1.36%.
+
+Answer: 1.36 %"
+"Based on the modest decline in night‐light intensity (–0.8%) but a strong increase in commercial land (from 43.1% to 48.0%) and a rise in CO emissions (+10.6%) Gwangjin-gu shows small but positive service-sector–led growth. This pattern is very similar to Jongno-gu (2.2%) and Yongsan-gu (1.86%) where night‐lights were flat or down but commercial expansion drove ≈2% growth. Thus a reasonable estimate for Gwangjin-gu’s 2018–2021 GDP growth is:
+
+Answer: 2.0 %"
+"To estimate Dongdaemun-gu’s GDP growth from 2018 to 2021 let’s compare it with other Seoul districts (Seongdong Yongsan Gwangjin Jongno) whose night‐light and land‐use changes and known GDP growths are:
+
+• Seongdong-gu:  
+  – Sum night‐light +5.29% → GDP +1.36%  
+  – Commercial share +5.5% rel.  
+
+• Yongsan-gu:  
+  – Sum night‐light –3.74% → GDP +1.86%  
+  – Commercial share –5.3% rel.  
+
+• Gwangjin-gu:  
+  – Sum night‐light –0.77% → GDP +2.00%  
+  – Commercial share +11.4% rel.  
+
+• Jongno-gu:  
+  – Sum night‐light +0.68% → GDP +2.20%  
+  – Commercial share +6.8% rel.  
+
+Dongdaemun-gu experienced:  
+  – Sum night‐light +5.91% (very close to Seongdong’s +5.29%)  
+  – Commercial share from 59.8%→65.1% (+8.9% rel.)  
+  – Transportation share shrank from 11.2%→7.8%  
+
+Interpolating between Seongdong’s relatively modest GDP growth at +1.36% (for a ~5.3% light rise) and Gwangjin’s +2.00% growth (for a ~11.4% commercial gain albeit negative light change) Dongdaemun’s combination of a ~5.9% night-light boost and an ~8.9% commercial spur points to GDP growth somewhere in between. A straightforward linear interpolation yields:
+
+   GDP_growth ≈ 1.36% +  
+     (8.9%–5.5%)∕(11.4%–5.5%) × (2.00%–1.36%)  
+   ≈ 1.36% + 0.576×0.64%  
+   ≈ 1.36% + 0.37%  
+   ≈ 1.73%
+
+Rounded to one decimal place:
+
+Answer: 1.8 %"
+"For Jungnang-gu between 2018 and 2021 we observe:
+
+1. Night‐light intensity  
+   • Sum NTL rises from 5 108 to 5 453 (+6.8 %)  
+   • Avg NTL rises from 100.2 to 106.9 (+6.7 %)  
+
+2. Commercial land area  
+   • 44.5 % → 47.3 % (8.1 → 8.7 km²) ⇒ +6.3 %  
+
+3. CO column amount  
+   • 0.726 → 0.796 mol/m² ⇒ +9.6 %  
+
+These feature changes are very close to Seongdong-gu (NTL +5.3 % CO +10.5 % Δcommercial +5.5 % → GDP 1.36 %) and Dongdaemun-gu (NTL +5.9 % CO +10.7 % Δcommercial +8.9 % → GDP 1.8 %). Jungnang-gu shows slightly higher NTL and commercial growth but modestly lower CO growth so its GDP growth should lie between those two.  
+
+Answer: 1.7 %"
+"To estimate Gangbuk-gu’s GDP growth rate from 2018 to 2021 we compare its key indicators with those of other Seoul districts whose growth rates we know:
+
+1. Nightlight intensity (a proxy for economic activity) fell slightly:
+   - Sum: 4181 → 4054 (–3.1%)
+   - Average: 20.60 → 19.97 (–3.1%)
+   By contrast districts with positive growth (Seongdong 1.36% Dongdaemun 1.8%) showed small increases in nightlights. A decline of ~3% suggests weak or even contractionary local economic trends.
+
+2. Commercial land area also edged down (26.0% → 25.7%) rather than up.  
+   Districts with growth showed commercial area expansions of around 2–5%.
+
+3. Factory and transportation areas both shrank more noticeably (factory 0.5%→0.2% transport 1.0%→0.2%) whereas growth areas held steady or grew. 
+
+4. Pollutant and temperature signals are mixed:
+   - CO rose by ~9.5% and land‐surface temperature rose by ~14% hinting at some development or densification.  
+   - NO₂ stayed roughly flat.
+
+5. Taken together the decline in nightlights and commercial/industrial footprints almost offsets the uptick in localized emissions and heat. Compared to other Seoul districts (which ranged from ~1.4% in more central areas to ~2.2% in very central ones) Gangbuk-gu’s profile is weaker. 
+
+6. Balancing these factors Gangbuk-gu likely experienced marginally positive but sub-1% growth over the period.
+
+Answer: 0.9 %"
+"Here is a rough reasoning line by line then the final estimate:
+
+1.  Night‐light change 2018→2021: 3681.47 → 3556.02 a fall of about –3.4%.  In many of the Seoul districts a negative night‐light change is partially offset by other growth factors so GDP still stays slightly positive.
+
+2.  Commercial land share rises from 30.1% to 31.3% (+1.2 percentage points or +4.0% relative).  Districts with similar commercial upticks (and mild negative light change) see growth around 1%–1.4%.
+
+3.  Factory and transport land both shrink (factory down 0.9→0.3 pp transport down 5.9→3.7 pp) which would shave a little off growth but these are small absolute areas in a mixed urban district.
+
+4.  Pollution is essentially flat (NO₂ constant SO₂ from 0→0.004 CO up ~9%) and surface temperature rises modestly (+1.4 °C) both having minor impact.
+
+5.  Comparing to other Seoul gu that lost night‐light but gained a bit in commerce (e.g. Gangbuk 0.9% Seongdong 1.36%) Dobong’s mix of a slightly larger commercial gain (+4.0%) but slightly deeper light drop (–3.4%) points toward a GDP rise just above 1%.
+
+6.  Averaging analogous districts suggests an annualized GDP growth around 1.1%–1.3%.  
+
+Answer: 1.12 %"
+"To estimate Nowon-gu’s 2018–2021 GDP growth I compare its changes in proxy indicators (nightlights CO emissions land-use shifts) to those of other districts whose growth we know.
+
+1. Nightlight sum  
+   - Nowon: 6 481.9 → 7 404.3 (+14.2%)  
+   - High-growth areas (e.g. Gwangsan +9.3% lights → +16.8% GDP; Jecheon +11.9% lights → +7.3% GDP)  
+   - Medium growth areas (Seongbuk +1.5% lights → +5.2% GDP; Cheongju +10.7% lights → +3.0% GDP)
+
+2. CO emissions  
+   - Nowon: 1.393 → 1.525 (+9.5%)  
+   - Seongbuk: +9.9% CO → +5.24% GDP  
+   - Seongdong: +11.3% CO → +1.36% GDP
+
+3. Commercial‐area expansion  
+   - Nowon: 27.0% → 28.6% (+1.6 pp)  
+   - Seongbuk: +2.4 pp → +5.24% GDP  
+   - Jungnang: +2.8 pp → +1.70% GDP
+
+4. Industrial complexes  
+   - Nowon has none like most Seoul districts which tend to see modest service‐sector‐driven growth (~1–2%) unless there is strong nightlight/CO growth.
+
+Putting this together:
+- Nightlight and CO gains are robust (comparable to Seongbuk’s) but industrial/commercial buildup is more modest than in high-growth districts (Gwangsan Sokcho Jecheon).  
+- Service/districts in northern Seoul (Gangbuk Seongdong Jungnang) showed ~1–2% growth despite small light gains; Seongbuk bucked that trend with higher service/commercial density to reach ~5.2%.
+
+Nowon’s light & CO gains (≈+14%/+9.5%) are well above Seongbuk’s but its commercial expansion is smaller. Balancing these I infer a mid-range service-sector growth roughly on the order of 5%–6%.  
+
+Answer: 5.13 %"
+"To estimate Eunpyeong-gu’s GDP growth between 2018 and 2021 let’s compare its key indicators against similar Seoul districts (Seongbuk-gu Nowon-gu etc.) whose growth rates we know.
+
+1. Nightlight intensity  
+   - Eunpyeong: from 4935.213 → 5488.542 (+11.21%)  
+   - Nowon: +14.29% ⇒ 5.13% growth  
+   - Seongbuk: +1.44% ⇒ 5.237% growth  
+
+2. Commercial area share  
+   - Eunpyeong: 30.4% → 32.7% (+2.3 pp)  
+   - Nowon: +1.6 pp  
+   - Seongbuk: +2.4 pp  
+
+3. Factory share  
+   - Eunpyeong: 1.9% → 0.8% (−1.1 pp)  
+   - Similar small drops in other residential districts (e.g. Jungnang Seongdong).  
+
+4. Transportation share  
+   - Eunpyeong: 2.8% → 3.6% (+0.8 pp)  
+   - Comparable to Seongbuk (+0.9 pp) and Seongdong (+0.5 pp).  
+
+5. CO emissions  
+   - Eunpyeong: +11.8%  
+   - Similar rises (9–11%) in other districts yielding 1–5% growth.  
+
+6. Land surface temperature  
+   - Eunpyeong: +1.0 °C (urban heat‐island intensifies with development)  
+
+Comparison:  
+- Eunpyeong’s nightlight growth (11.2%) is lower than Nowon’s but far higher than Seongbuk’s.  
+- Its increase in commercial share (+2.3 pp) is on par with Seongbuk and stronger than Nowon.  
+- Factory share declines slightly typical of areas shifting from light‐industrial to service/commercial.  
+
+Interpolating between Nowon (5.13%) and Seongbuk (5.237%) given Eunpyeong’s intermediate light growth and strong commercial expansion we arrive at an estimate of about 5.18%.
+
+Answer: 5.18 %"
+"Reasoning:
+
+1. Nightlight intensity growth  
+   - Seodaemun-gu’s total nightlight rose from 4549.8 to 4942.9 an increase of +8.7%  
+   - Compare with other Seoul districts:  
+     • Seongdong (+5.3% NL → +1.36% GDP)  
+     • Dongdaemun (+5.8% NL → +1.8% GDP)  
+     • Gwangjin (−0.8% NL → +2.0% GDP)  
+     • Eunpyeong (+11.1% NL → +5.18% GDP)  
+   - Interpolating: ~8.7% NL growth would map to about (8.7/11.1)×5.18% ≈ 4.1% if fully commercial but central districts tend to moderate out around 3–4%.
+
+2. Commercial area expansion  
+   - Commercial share rose modestly from 38.5% to 39.7% (+1.2 pp)  
+   - Smaller absolute gain than Seongdong (+2.6 pp) or Dongdaemun (+5.3 pp) suggesting a slightly lower multiplier on GDP.
+
+3. Industrial and transportation footprint  
+   - Very low factory footprint (down from 0.5% to 0.4%) and stable transport share similar to other central Seoul wards with modest GDP gains.
+
+4. Environmental and temperature changes  
+   - Small increases in NO₂ SO₂ CO and land surface temperature are in line with moderate economic expansion.
+
+5. Synthesis  
+   - Given the strong nightlight signal but modest commercial area growth and parallels with other Seoul wards a GDP growth around 3.9% is consistent.
+
+Answer: 3.9 %"
+"To estimate GDP growth for Mapo-gu we compare its 2018→2021 changes with those of similar Seoul districts:
+
+1. Nightlight sum fell by –5.46% signaling weak or contracting economic activity.  
+2. Average nightlight fell by the same proportion reinforcing that signal.  
+3. Commercial area shrank from 47.8% to 45.6% (–2.2pp) another drag.  
+4. Transportation area stayed nearly flat (–0.1pp) little effect.  
+5. CO emissions rose by +13.4% suggesting some industrial/commercial uptick.  
+6. NO₂ rose marginally (+0.0→+0.005mol/m²) SO₂ also rose slightly but pollution changes are small.  
+7. Land surface temperature rose +1.3°C a minor positive proxy for urban activity.
+
+By comparison districts with negative nightlight changes and modest CO gains—like Gangbuk-gu (nightlight –3% CO +9.6%)—showed ~0.9% growth. Mapo’s deeper nightlight decline but stronger CO gain roughly balance to a lower net figure. Accounting for the stronger drag from a larger nlight decrease offset by higher CO gives an estimated growth of about 0.6%.
+
+Answer: 0.6 %"
+"To estimate Yangcheon-gu’s GDP growth from 2018 to 2021 we compare its changes in night‐light land-use and pollution with those of similar Seoul districts whose ground‐truth GDP growth rates we know:
+
+1. Night‐light intensity  
+   • Yangcheon’s sum of night lights rose only ~0.5% (5561 → 5588) anemic compared to Eunpyeong’s +11.2% and Seongdong’s +5.3%.  
+
+2. Commercial area increase  
+   • Yangcheon’s commercial land jumped ~9.6% (9.4 → 10.3 km²) a bit stronger than Eunpyeong’s +7.8% and Seongbuk’s +6.2%.  
+
+3. Transportation  
+   • Yangcheon saw essentially no gain in transport area (0.8 → 0.8 km²) whereas high-growth districts like Seongbuk (+33%) and Eunpyeong (+38%) had major road/rail expansions.  
+
+4. Pollution rise (proxy for activity)  
+   • CO rose +12.4% in Yangcheon similar to Eunpyeong’s +11.8% which corresponded to a ~5.2% GDP gain.  
+
+5. Temperature and density  
+   • A large +2.4 °C land‐surface warming suggests intensified urbanization again comparable to Eunpyeong.  
+
+Weighting these indicators:  
+– The weak night‐light uplift and no transport build ‑down-weight Yangcheon’s growth  
+– But strong commercial expansion and pollution uptick support a mid-high growth rate  
+
+Eunpyeong-gu with similarly strong pollution and commercial gains (but much higher night lights and transport growth) recorded +5.18% GDP growth. Seongbuk-gu despite modest night‐light growth saw +5.24% GDP on comparable commercial gains +6.2%. Yangcheon sits between these so we infer a similar ~5% growth slightly under Seongbuk because of weaker transport and night‐light signals.
+
+Answer: 5.3 %"
+"Here is the step‐by‐step reasoning for Gangseo-gu Seoul:
+
+1.  Nightlights  
+    – 2018 → 2021: 10 112.9 → 10 502.4  
+    – Rel. increase ≈ (10 502.4 – 10 112.9) / 10 112.9 ≈ 3.8%  
+    A modest uptick indicating some intensification of economic activity.
+
+2.  Commercial area  
+    – 2018: 37.5% of 41.5 km² = 15.6 km²  
+    – 2021: 40.2% of 41.5 km² = 16.7 km²  
+    – Δ ≈ +1.1 km² → +7.1% relative growth  
+    Commercial expansion in line with moderate retail/service growth.
+
+3.  Factory area  
+    – 2018: 2.4% = 1.0 km²  
+    – 2021: 3.8% = 1.6 km²  
+    – Rel. increase ≈ 60%  
+    Small absolute base but a clear sign of some industrial investment.
+
+4.  Transportation area  
+    – 14.4% → 14.7% (≈ +2.1% rel.)  
+    Road/rail/networks continue to grow slowly.
+
+5.  Pollution & Temperature  
+    – CO up from 1.619 to 1.823 mol/m² (+12.6%) NO₂ stable SO₂ from 0 → 0.012 mol/m²  
+    – Land‐surface temperature +3.0 °C  
+    These reflect rising activity though still low in absolute terms.
+
+6.  Relative comparison  
+    – Yangcheon-gu (nightlights +0.5% comm +9.6%) → GDP +5.3%  
+    – Seongdong-gu (+5.3% +5.5%) → +1.36%  
+    – Seongbuk-gu (+1.45% +6.2%) → +5.24%  
+    – Gangseo-gu’s nightlights (+3.8%) are stronger than Seongbuk or Yangcheon; commercial is mid‐range; factory growth is higher.  
+
+Taken together Gangseo-gu saw a modest—but not spectacular—rise in all key remote‐sensing proxies of economic activity. We bracket its real growth rate between Seoul’s low‐single‐digit district figures (~1–2%) and the higher 5–6% seen in faster-growing districts. A balanced estimate is:
+
+Answer: 4.8 %"

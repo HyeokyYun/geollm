@@ -1,0 +1,21 @@
+{
+    "1 Pyonganbuk-do Unsan-gun": {
+        "ADM0": "PRK_16_20x10_2024",
+        "ADM1": "Pyonganbuk-do",
+        "ADM2": "Unsan-gun",
+        "nightlight": {
+            "Nightlight_Sum": {
+                "val": 31.70670509338379,
+                "desc": "Sum of nightlight intensity",
+                "type": "default",
+                "weight": null
+            },
+            "Nightlight_Average": {
+                "val": 0.0222035749953668,
+                "desc": "Average nightlight intensity",
+                "type": "ratio",
+                "weight": 160.59465670661734
+            }
+        }
+    }
+}
